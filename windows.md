@@ -144,28 +144,32 @@ winget install yorukot.superfile
 
 ### AI Tools & Agents
 
-- CLI Tools
+Gemini -> general
+NotebookLM -> estudios
+Gamma -> presentaciones
+Tactiq -> reuniones
+Magnific -> imagenes
+Runway -> videos
+Lovable -> webs
+n8n -> agentes
 
 ```sh
-# OpenCode CLI
+# OpenCode
 winget install SST.OpenCode
-```
-
-```sh
-# Claude Code CLI
-winget install Anthropic.ClaudeCode
-```
-
-- Agents
-
-```sh
-# OpenCode Desktop
 winget install SST.OpenCodeDesktop
 ```
 
 ```sh
 # Claude
 winget install Anthropic.Claude
+winget install Anthropic.ClaudeCode
+```
+
+```sh
+# Antigravity
+winget install Google.Antigravity
+winget install Google.AntigravityCLI
+winget install Google.AntigravityIDE
 ```
 
 ```sh
@@ -181,8 +185,6 @@ winget install ElementLabs.LMStudio
 ```sh
 # Ollama
 winget install Ollama.Ollama
-
-# Ollama Portable
 winget install Ollama.Ollama.Portable
 ```
 
