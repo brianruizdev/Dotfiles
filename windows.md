@@ -166,12 +166,8 @@ winget install Anthropic.ClaudeCode
 ```
 
 ```sh
-# Gemini
+# Gemini & Antigravity
 winget install Google.GeminiDesktop
-```
-
-```sh
-# Antigravity
 winget install Google.Antigravity
 winget install Google.AntigravityCLI
 winget install Google.AntigravityIDE
