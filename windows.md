@@ -155,14 +155,19 @@ n8n -> agentes
 
 ```sh
 # OpenCode
-winget install SST.OpenCode
-winget install SST.OpenCodeDesktop
+winget install Anomaly.OpenCode
+winget install Anomaly.OpenCode.Desktop
 ```
 
 ```sh
 # Claude
 winget install Anthropic.Claude
 winget install Anthropic.ClaudeCode
+```
+
+```sh
+# Gemini
+winget install Google.GeminiDesktop
 ```
 
 ```sh
